@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/types.ts","./src/vite-env.d.ts","./src/components/exportbutton.tsx","./src/components/modelchip.tsx","./src/components/prompthistory.tsx","./src/components/resultcard.tsx","./src/components/scorebar.tsx","./src/components/toast.tsx","./src/hooks/usepromptdiff.ts","./src/utils/diffhighlight.ts"],"version":"5.9.3"}
